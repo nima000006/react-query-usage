@@ -1,8 +1,10 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm ci",
   "git": {
     "deploymentEnabled": {
-      "review/spa-direct-routes": false
+      "review/spa-direct-routes": false,
+      "review/oasis-clean-vercel-install": false
     }
   },
   "rewrites": [
